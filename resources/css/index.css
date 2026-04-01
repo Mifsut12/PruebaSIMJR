@@ -1,0 +1,171 @@
+/* Control preciso de los pixeles de los bordes */
+
+html{
+    box-sizing: border-box;
+    
+}
+
+*,*::after,*::before{
+    box-sizing: inherit;
+}
+
+body{
+    color: white;
+    background-color: darkblue;
+    margin: 0%;
+    text-align: center;
+}
+/* Estilo de la cabecera */
+
+
+
+
+.header-nav{
+    background-color: black;   
+    padding: 0;
+    margin: 0;
+}
+
+.header-nav-ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    
+}
+
+.header-nav-ul-li a{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header-nav-ul-li:hover{
+    background-color: blue;
+}
+
+
+/* Centrar elementos de mensaje de bienvenida e inicio de sesión */
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.div-inicioDeSesion{
+    
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: yellow;
+   
+}
+
+
+.div-inicioDeSesion-form{
+    border: solid medium yellow;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+    
+    
+}
+
+.div-inicioDeSesion-form > *{
+    flex: 45%;
+}
+
+
+/* Menu horizontal */
+
+
+.aside{
+    border:solid thin white;
+    width: 10%;
+    background-color: teal;
+    
+    
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 5vh;
+    
+}
+
+/* Estilos del pie de página */
+
+
+.footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100vw;
+    position: absolute;
+    bottom: 0;
+    left: 0%;
+    
+}
+
+.footer-h2,.footer-h3{
+    width: 100%;
+    text-align: center;
+}
+
+.footer-h4, .footer-h5{
+    width: 50%;
+    text-align: center;
+}
+
+a{
+    display: block;
+}
+
+
+/* Enlaces */
+a:link{
+    color: white;
+}
+
+a:visited {
+    color:yellow
+}
+/* Tablas  */
+table{
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Cabecera del login */
+
+.header-login{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}
+
+
+.form-proyecto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-proyecto > * {
+    width: 50%;
+}

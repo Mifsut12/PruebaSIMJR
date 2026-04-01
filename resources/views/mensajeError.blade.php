@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    @vite(['resources/css/index.css'])
+</head>
+<body>
+    <header>
+        <nav class = "header-nav">
+        <ul class = "header-nav-ul">
+            <li class="header-nav-ul-li"><a href = "/">Inicio</a></li>
+        </ul>    
+    </header>
+        <h1> {{$mensaje}} </h1>
+        @if(Auth::check())
+            <a href = "/menuLogin"> Volver al perfil </a>
+        @endif
+        <a href = "/"> Inicio </a>
+
+        <footer class = "footer"> 
+        <h2 class = "footer-h2">Creado por Ricardo </h2>
+        <h3 class = "footer-h3"> Contacto </h3>
+        <h4 class = "footer-h4"> Teléfono </h4>
+        <h4 class = "footer-h4"> Correo </h4>
+        <h5 class = "footer-h5"> 123456789 </h5>
+        <h5 class = "footer-h5"> micorreo@correo.es </h5>
+    </footer>
+</body>
+</html>
